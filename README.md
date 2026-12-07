@@ -1,5 +1,13 @@
 # React Frontend Practice
 
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="React Frontend Practice — Day-by-day frontend development exercises" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp; <a href="#getting-started">Getting Started</a>
+</p>
+
 **A collection of day-by-day frontend development exercises.**
 
 ## Overview
